@@ -84,38 +84,8 @@
       #go{position:absolute;z-index:4;left:50%;bottom:16%;transform:translateX(-50%);padding:14px 28px;border-radius:99px;border:1px solid #57e4f5;background:#07132ae6;color:#dffaff;font-weight:700;cursor:pointer;box-shadow:0 0 30px #57e4f566;white-space:nowrap}
     #iname{position:absolute;z-index:3;left:0;right:0;bottom:18%;text-align:center;color:#dffaff;font:700 clamp(1.4rem,6vw,3.4rem) "Space Grotesk",sans-serif;letter-spacing:.18em;text-shadow:0 0 30px #2f7bff;opacity:0;transform:scale(1.4);transition:.9s}#iname.on{opacity:1;transform:none}
       .dtag-model{position:relative;min-height:340px;background:radial-gradient(circle at 50% 60%,rgba(70,154,255,.25),transparent 68%)}
+      @media(max-width:600px){#music{left:10px;bottom:calc(10px + env(safe-area-inset-bottom,0px));max-width:46vw;padding:7px 10px;font-size:10px}}
   </style>
-<style id="mobile-layout-preview">
-/* Mobile-layout preview: original visual theme retained; only responsive layout is applied. */
-html, body { width:100%; min-height:100%; margin:0; overflow-x:hidden; }
-body { display:block; padding:0; }
-.wrap { width:100%; max-width:560px; margin:0 auto; }
-section, .section { padding:76px 20px !important; }
-.wrap, .container, .inner { max-width:100%; }
-.topbar { left:0; right:0; }
-.nav { min-height:68px; padding:0 18px; }
-.navlinks { display:none; }
-.menu-btn { display:block; }
-.navlinks.open { display:flex; position:absolute; top:68px; left:0; right:0; padding:22px; flex-direction:column; gap:18px; background:var(--nav); border-bottom:1px solid var(--line); }
-.hero { min-height:100svh; padding:112px 20px 55px !important; }
-.hero-grid, .about-grid, .cards, .event-panel, .school-grid, .sports-scenes, .belt-panel, .split-head { grid-template-columns:1fr !important; }
-.hero-grid { gap:26px !important; }
-.hero h1 { font-size:clamp(2.7rem,12vw,4.3rem) !important; }
-.hero-meta { flex-wrap:wrap; gap:16px; }
-.visual { min-height:390px !important; height:390px !important; }
-.portrait-frame { width:min(78%,330px); }
-.about-card, .info-card, .event-panel, .school-photo, .school-copy, .contact { padding:22px !important; }
-.gallery { grid-template-columns:repeat(2,minmax(0,1fr)) !important; grid-auto-rows:145px !important; }
-.gallery-item { min-width:0; }
-.sport-scene { height:330px !important; }
-.event-art { min-height:240px !important; }
-.belt-panel { gap:18px !important; }
-.contact { margin:0; }
-.footer-inner { flex-direction:column; align-items:flex-start; }
-.cta-row { gap:10px; }
-.btn { max-width:100%; }
-img, video, iframe { max-width:100%; }
-</style>
 </head>
 <body>
   <div id="intro" hidden><button id="skip">Skip intro</button><button id="go">▶ Tap to start</button><div id="iname">DIVYANSHU GUPTA</div></div>
@@ -244,6 +214,8 @@ img, video, iframe { max-width:100%; }
 
   <dialog class="lightbox" id="lightbox"><img alt=""></dialog>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script>window.THREE||document.write('<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js"><\/script>')</script>
+  <script>window.THREE||document.write('<script src="https://unpkg.com/three@0.128.0/build/three.min.js"><\/script>')</script>
   <script>
   (()=>{
     const box=document.getElementById("lightbox");
@@ -258,6 +230,15 @@ img, video, iframe { max-width:100%; }
     const rod=(p,r,h,c,x,y,z)=>add(p,new THREE.CylinderGeometry(r,r,h,14),c,x,y,z);
 
     function stage(el,cam,look,build){
+      if(!el.dataset.live){
+        let kill;
+        new IntersectionObserver(([e])=>{
+          if(e.isIntersecting&&!kill){el.dataset.live="1";kill=stage(el,cam,look,build);delete el.dataset.live}
+          else if(!e.isIntersecting&&kill){kill();kill=null}
+        },{rootMargin:"100px"}).observe(el);
+        return;
+      }
+      const ac=new AbortController();
       let r;try{r=new THREE.WebGLRenderer({antialias:true,alpha:true})}catch(e){el.textContent="3D view is not supported on this device.";return}
       r.setPixelRatio(Math.min(devicePixelRatio,2));el.appendChild(r.domElement);
       const sc=new THREE.Scene(),world=new THREE.Group(),c=new THREE.PerspectiveCamera(38,1,.1,100);
@@ -265,13 +246,14 @@ img, video, iframe { max-width:100%; }
       const sun=new THREE.DirectionalLight(0xffffff,.6);sun.position.set(3,6,4);sc.add(sun);
       const update=build(world);let t=0,last=0,on=false,id=0,tilt=0;
       const draw=()=>r.render(sc,c);
-      new ResizeObserver(()=>{const w=el.clientWidth,h=el.clientHeight;r.setSize(w,h);c.aspect=w/h;c.zoom=Math.min(1,c.aspect/1.25);c.updateProjectionMatrix();draw()}).observe(el);
+      const ro=new ResizeObserver(()=>{const w=el.clientWidth,h=el.clientHeight;r.setSize(w,h);c.aspect=w/h;c.zoom=Math.min(1,c.aspect/(el.id==="badminton"&&w<500?1.45:1.25));c.updateProjectionMatrix();draw()});ro.observe(el);
       const host=el.parentElement;
-      host.addEventListener("pointermove",e=>{const b=host.getBoundingClientRect();tilt=((e.clientX-b.left)/b.width-.5)*.7},{passive:true});
-      host.addEventListener("pointerleave",()=>tilt=0);
+      host.addEventListener("pointermove",e=>{const b=host.getBoundingClientRect();tilt=((e.clientX-b.left)/b.width-.5)*.7},{passive:true,signal:ac.signal});
+      host.addEventListener("pointerleave",()=>tilt=0,{signal:ac.signal});
       const loop=now=>{const dt=Math.min((now-last)/1000,.05);last=now;t+=dt;update(t,dt);world.rotation.y+=(tilt-world.rotation.y)*Math.min(1,dt*5);draw();id=requestAnimationFrame(loop)};
       update(.6,1);
-      if(!still)new IntersectionObserver(([e])=>{if(e.isIntersecting&&!on){on=true;last=performance.now();id=requestAnimationFrame(loop)}else if(!e.isIntersecting){on=false;cancelAnimationFrame(id)}}).observe(el);
+      let io;if(!still)(io=new IntersectionObserver(([e])=>{if(e.isIntersecting&&!on){on=true;last=performance.now();id=requestAnimationFrame(loop)}else if(!e.isIntersecting){on=false;cancelAnimationFrame(id)}})).observe(el);
+      return()=>{cancelAnimationFrame(id);ro.disconnect();if(io)io.disconnect();ac.abort();r.dispose();r.forceContextLoss();r.domElement.remove()};
     }
 
     function person(p,shirt,pants,belt){
@@ -340,33 +322,6 @@ img, video, iframe { max-width:100%; }
       c.addEventListener("pointermove",e=>{const b=c.getBoundingClientRect();c.style.transform=`perspective(800px) rotateX(${(.5-(e.clientY-b.top)/b.height)*8}deg) rotateY(${((e.clientX-b.left)/b.width-.5)*8}deg)`});
       c.addEventListener("pointerleave",()=>c.style.transform="");
     });
-  })();
-  </script>
-  <!-- Additive recovery: if the primary Three.js CDN fails, load a mirror and retry the unchanged scene initializer. -->
-  <script>
-  (()=>{
-    if(window.THREE)return;
-    const sources=[
-      "https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js",
-      "https://unpkg.com/three@0.128.0/build/three.min.js"
-    ];
-    const retry=index=>{
-      if(index>=sources.length)return;
-      const loader=document.createElement("script");
-      loader.src=sources[index];
-      loader.onload=()=>{
-        if(!window.THREE){retry(index+1);return;}
-        const initializer=[...document.scripts].find(script=>script.textContent.includes("if(!window.THREE)return;"));
-        if(initializer){
-          const rerun=document.createElement("script");
-          rerun.textContent=initializer.textContent;
-          document.body.appendChild(rerun);
-        }
-      };
-      loader.onerror=()=>retry(index+1);
-      document.head.appendChild(loader);
-    };
-    retry(0);
   })();
   </script>
 
@@ -442,7 +397,7 @@ img, video, iframe { max-width:100%; }
     const go=document.getElementById("go"),iname=document.getElementById("iname");
     box.addEventListener("click",e=>{document.getElementById("bgm").play().catch(()=>{});if(started||e.target.id==="skip")return;started=true;go.remove();limit=setTimeout(endIntro,45000)});
     (function loop(now){
-      if(box.hidden){R.dispose();R.domElement.remove();return}
+      if(box.hidden){R.dispose();R.forceContextLoss();R.domElement.remove();return}
       const dt=Math.min(Math.max(0,((now||last)-last)/1000),.05);last=now||last;t=started?t+dt*.6:Math.min(2.4,t+dt);
       if(started&&t<2.4)t=2.4;
       iname.classList.toggle("on",t>=14.7);
