@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#080d1b" />
+  <meta name="description" content="Divyanshu Gupta — Young Developer & Technology Innovator. Engineering ideas, building possibilities." />
+  <title>Divyanshu Gupta — Young Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#080d1b;--bg2:#0d1427;--panel:rgba(18,29,53,.68);--text:#f4f7ff;--muted:#9aa8c4;--line:rgba(164,190,255,.15);--blue:#5c8dff;--cyan:#57e4f5;--violet:#a58bff;--shadow:0 30px 90px rgba(0,0,0,.35);--nav:rgba(8,13,27,.72)}
+    [data-theme="light"]{--bg:#f4f7fc;--bg2:#eaf0fa;--panel:rgba(255,255,255,.78);--text:#111a2d;--muted:#5e6b82;--line:rgba(26,54,100,.14);--blue:#315fe8;--cyan:#078ea8;--violet:#7456d9;--shadow:0 25px 70px rgba(34,55,94,.13);--nav:rgba(244,247,252,.78)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--text);font-family:Manrope, sans-serif;overflow-x:hidden;transition:background .45s,color .45s}body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-2;background:radial-gradient(ellipse at 78% 8%,rgba(67,113,255,.23),transparent 35%),radial-gradient(ellipse at 10% 45%,rgba(41,213,232,.13),transparent 32%),radial-gradient(ellipse at 52% 100%,rgba(120,74,255,.12),transparent 42%),linear-gradient(145deg,var(--bg),var(--bg2))}
+    a{color:inherit;text-decoration:none}button{font:inherit}.wrap{width:min(1160px,calc(100% - 44px));margin:auto}.mono{font:11px "DM Mono",monospace;letter-spacing:.17em;text-transform:uppercase;color:var(--cyan)}.section{padding:112px 0;position:relative}.eyebrow{display:flex;align-items:center;gap:12px;margin-bottom:18px}.eyebrow:before{content:"";width:30px;height:1px;background:var(--cyan)}h1,h2,h3,p{margin-top:0}h1,h2,h3{font-family:"Space Grotesk",sans-serif;letter-spacing:-.045em}h2{font-size:clamp(2.3rem,5vw,4.2rem);line-height:1.04;margin-bottom:18px}.lead{color:var(--muted);line-height:1.8;max-width:660px;font-size:1.02rem}.gradient{background:linear-gradient(100deg,var(--text) 10%,#8bb5ff 50%,var(--cyan));-webkit-background-clip:text;background-clip:text;color:transparent}.topbar{position:fixed;z-index:50;top:0;left:0;right:0;background:var(--nav);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}.nav{height:76px;display:flex;align-items:center;justify-content:space-between}.brand{font:700 18px "Space Grotesk";letter-spacing:-.04em}.brand span{color:var(--cyan)}.navlinks{display:flex;gap:26px;align-items:center}.navlinks a{font-size:12px;color:var(--muted);transition:.25s}.navlinks a:hover{color:var(--text)}.nav-actions{display:flex;gap:10px;align-items:center}.iconbtn,.menu-btn{width:39px;height:39px;border:1px solid var(--line);border-radius:50%;background:var(--panel);color:var(--text);cursor:pointer}.menu-btn{display:none}.hero{min-height:100svh;display:grid;align-items:center;padding:125px 0 65px;position:relative;overflow:hidden}.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:45px}.hero h1{font-size:clamp(3.5rem,8vw,7.3rem);line-height:.91;margin:18px 0 25px;max-width:760px}.hero h1 .outline{-webkit-text-stroke:1px var(--muted);color:transparent}.hero-copy{font-size:clamp(1rem,1.5vw,1.18rem);line-height:1.8;color:var(--muted);max-width:580px}.cta-row{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 19px;border-radius:999px;border:1px solid var(--line);font-size:12px;font-weight:800;letter-spacing:.02em;transition:transform .25s,box-shadow .25s,background .25s}.btn:hover{transform:translateY(-3px);box-shadow:0 12px 35px rgba(76,133,255,.2)}.btn.primary{background:linear-gradient(110deg,#4778f5,#4cbfdc);border:0;color:white}.btn.secondary{background:var(--panel)}.hero-meta{display:flex;gap:28px;margin-top:48px;color:var(--muted);font:10px "DM Mono";letter-spacing:.12em;text-transform:uppercase}.hero-meta strong{display:block;color:var(--text);font:600 13px Manrope;letter-spacing:0;margin-top:7px}.visual{height:min(590px,70vw);min-height:400px;position:relative;display:grid;place-items:center;perspective:1000px}.orbital{position:absolute;width:85%;aspect-ratio:1;border-radius:50%;border:1px solid rgba(111,163,255,.23);transform:rotateX(68deg) rotateZ(-25deg);box-shadow:0 0 70px rgba(63,130,255,.12),inset 0 0 60px rgba(63,130,255,.08);animation:orbit 18s linear infinite}.orbital.two{width:68%;transform:rotateX(70deg) rotateZ(45deg);animation-direction:reverse;border-color:rgba(80,226,244,.25)}.orbital:after{content:"";position:absolute;width:9px;height:9px;border-radius:50%;background:var(--cyan);top:10%;left:15%;box-shadow:0 0 20px var(--cyan)}@keyframes orbit{to{transform:rotateX(68deg) rotateZ(335deg)}}.portrait-frame{width:min(330px,70%);aspect-ratio:.78;position:relative;border-radius:170px 170px 34px 34px;overflow:hidden;border:1px solid rgba(151,188,255,.35);box-shadow:0 30px 90px rgba(0,0,0,.38),0 0 65px rgba(72,137,255,.2);transform:rotateY(-7deg) rotateX(3deg);z-index:2;background:linear-gradient(145deg,#172b52,#0c1428)}.portrait-frame:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 58%,rgba(5,10,24,.55));pointer-events:none}.portrait-frame img{width:100%;height:100%;object-fit:cover;object-position:center 20%}.float-tag{position:absolute;z-index:3;padding:12px 15px;border:1px solid var(--line);background:var(--panel);backdrop-filter:blur(16px);border-radius:14px;box-shadow:var(--shadow);font-size:11px}.float-tag b{display:block;font-size:13px;margin-top:4px}.tag-a{top:18%;left:0}.tag-b{right:0;bottom:19%}.scroll-cue{position:absolute;bottom:28px;left:50%;transform:translateX(-50%);font:10px "DM Mono";color:var(--muted);letter-spacing:.18em;text-transform:uppercase}.scroll-cue:after{content:"";display:block;width:1px;height:32px;background:linear-gradient(var(--cyan),transparent);margin:10px auto 0}
+    .about-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:80px;align-items:start}.about-card{padding:28px;border:1px solid var(--line);border-radius:24px;background:var(--panel);box-shadow:var(--shadow)}.about-card .big-num{font:700 4.4rem "Space Grotesk";letter-spacing:-.08em;color:var(--cyan)}.about-card p{color:var(--muted);line-height:1.7;margin-bottom:0}.pill-row{display:flex;flex-wrap:wrap;gap:9px;margin-top:25px}.pill{padding:9px 12px;border:1px solid var(--line);border-radius:99px;font-size:11px;color:var(--muted);background:var(--panel)}
+    .gateway{padding:50px;border-radius:30px;position:relative;overflow:hidden;background:linear-gradient(120deg,rgba(35,73,156,.55),rgba(15,31,57,.72));border:1px solid rgba(116,166,255,.25);box-shadow:var(--shadow)}[data-theme="light"] .gateway{background:linear-gradient(120deg,#dce8ff,#eefbff)}.gateway:after{content:"YDH";position:absolute;right:2%;bottom:-32%;font:800 clamp(9rem,24vw,20rem) "Space Grotesk";letter-spacing:-.12em;color:rgba(130,177,255,.08);pointer-events:none}.gateway-content{position:relative;z-index:1;max-width:680px}.gateway h2{font-size:clamp(2.5rem,5vw,4.8rem)}.gateway p{color:var(--muted);line-height:1.8;max-width:570px}
+    .split-head{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:42px}.split-head .lead{max-width:390px}.timeline{position:relative;margin-top:48px}.timeline:before{content:"";position:absolute;left:13px;top:4px;bottom:5px;width:1px;background:linear-gradient(var(--cyan),var(--line))}.year-row{display:grid;grid-template-columns:28px 105px 1fr auto;gap:20px;align-items:center;padding:16px 0;position:relative;border-bottom:1px solid var(--line);opacity:.57;transition:.3s}.year-row.current{opacity:1}.year-row .dot{width:9px;height:9px;border-radius:50%;background:var(--muted);border:2px solid var(--bg);z-index:1;margin-left:9px}.year-row.current .dot{background:var(--cyan);box-shadow:0 0 0 6px rgba(87,228,245,.12),0 0 18px var(--cyan)}.year{font:12px "DM Mono";color:var(--cyan)}.grade{font-weight:800}.year-row small{color:var(--muted);font-size:11px}.status{font:10px "DM Mono";text-transform:uppercase;letter-spacing:.1em;color:var(--muted)}.year-row.current .status{color:var(--cyan)}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.info-card{padding:27px;border:1px solid var(--line);border-radius:22px;background:var(--panel);min-height:220px;transition:.35s;position:relative;overflow:hidden}.info-card:hover{transform:translateY(-7px);border-color:rgba(87,228,245,.4);box-shadow:var(--shadow)}.card-icon{width:43px;height:43px;border-radius:14px;display:grid;place-items:center;background:rgba(87,228,245,.1);color:var(--cyan);font-size:20px;margin-bottom:25px}.info-card h3{font-size:1.35rem;margin-bottom:9px}.info-card p{font-size:13px;line-height:1.7;color:var(--muted);margin:0}.belt-track{display:flex;align-items:center;gap:10px;margin-top:23px}.belt{width:52px;height:10px;border-radius:3px;background:#f4f4f4;box-shadow:0 2px 6px #0003}.belt.yellow{background:#f0cf42}.belt.green{background:#2fa76d}.belt.active{outline:2px solid var(--cyan);outline-offset:4px}
+    .event-panel{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center;padding:35px;border:1px solid var(--line);border-radius:28px;background:var(--panel)}.event-art{min-height:300px;border-radius:20px;position:relative;overflow:hidden;background:radial-gradient(circle at 50% 45%,rgba(70,154,255,.4),transparent 28%),linear-gradient(140deg,#0b1934,#142b4f 55%,#08101f);display:grid;place-items:center}.event-art:before,.event-art:after{content:"";position:absolute;width:240px;height:240px;border:1px solid rgba(105,190,255,.45);transform:rotate(45deg);box-shadow:0 0 55px rgba(56,152,255,.18)}.event-art:after{width:170px;height:170px;transform:rotate(15deg);border-color:rgba(85,230,245,.5)}.event-mark{z-index:1;text-align:center;font:800 clamp(2.4rem,6vw,4.7rem) "Space Grotesk";letter-spacing:-.08em;color:white}.event-mark small{display:block;font:10px "DM Mono";letter-spacing:.22em;color:#79eafa;margin-top:10px}.event-copy h3{font-size:2rem}.event-copy p{color:var(--muted);line-height:1.8;font-size:14px}.event-label{display:inline-flex;padding:7px 10px;border-radius:99px;background:rgba(87,228,245,.1);color:var(--cyan);font:10px "DM Mono";letter-spacing:.12em;text-transform:uppercase;margin-bottom:18px}
+    .school-grid{display:grid;grid-template-columns:1fr 1fr;gap:17px}.school-photo{border-radius:23px;overflow:hidden;border:1px solid var(--line);background:var(--panel);min-height:260px}.school-photo img{width:100%;height:100%;min-height:260px;object-fit:cover;display:block}.school-copy{padding:27px;border:1px solid var(--line);border-radius:23px;background:var(--panel)}.school-logo{width:74px;height:74px;border-radius:18px;object-fit:cover;margin-bottom:20px}.school-copy p{color:var(--muted);font-size:13px;line-height:1.8}
+    .gallery{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:170px;gap:12px}.gallery-item{border-radius:17px;overflow:hidden;position:relative;background:linear-gradient(135deg,#14294b,#0b1427);border:1px solid var(--line)}.gallery-item:nth-child(3n+1){grid-row:span 2}.gallery-item img{width:100%;height:100%;object-fit:cover;transition:transform .7s}.gallery-item:hover img{transform:scale(1.07)}.gallery-item:after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(transparent,rgba(0,0,0,.5));pointer-events:none}
+    .contact{padding:65px;border-radius:30px;background:linear-gradient(125deg,rgba(49,94,211,.24),rgba(47,193,214,.12));border:1px solid var(--line);text-align:center}.contact h2{max-width:800px;margin:0 auto 18px}.contact p{color:var(--muted);max-width:570px;margin:0 auto 25px;line-height:1.8}.footer{padding:35px 0;border-top:1px solid var(--line);color:var(--muted);font-size:11px}.footer-inner{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s,transform .8s}.reveal.visible{opacity:1;transform:none}.progress{position:fixed;top:0;left:0;height:2px;width:0;background:linear-gradient(90deg,var(--blue),var(--cyan));z-index:100}.cursor-glow{position:fixed;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle,rgba(66,137,255,.09),transparent 68%);pointer-events:none;z-index:-1;transform:translate(-50%,-50%)}
+
+    .sports-scenes{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-bottom:18px}
+    .sport-scene{height:390px;position:relative;overflow:hidden;border-radius:26px;border:1px solid rgba(116,166,255,.28);background:#071329;isolation:isolate;box-shadow:0 28px 70px rgba(0,0,0,.35);transform-style:preserve-3d}
+    .badminton-scene>img{position:absolute;width:100%;height:100%;object-fit:cover;inset:0;opacity:.72;filter:saturate(1.15)}
+    .sport-scene:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(0deg,rgba(3,9,24,.97),transparent 70%),linear-gradient(120deg,rgba(31,104,255,.18),transparent 55%)}
+    .scene-overlay{position:absolute;z-index:5;left:25px;right:25px;bottom:22px}.scene-overlay h3{font-size:2rem;margin:8px 0}.scene-overlay p{font-size:12px;line-height:1.7;color:#d3e1ff;max-width:440px;margin:0}
+    .court-lines{position:absolute;z-index:2;inset:18% 9% 23%;border:2px solid rgba(130,240,255,.65);transform:perspective(500px) rotateX(52deg) scale(1.15);box-shadow:0 0 25px rgba(45,197,255,.35);background:linear-gradient(90deg,transparent 49.5%,rgba(130,240,255,.6) 50%,transparent 50.5%)}
+    .court-lines:after{content:"";position:absolute;inset:0 25%;border-left:1px solid #8cf4ff;border-right:1px solid #8cf4ff}
+    .player{position:absolute;z-index:3;width:30px;height:100px;bottom:26%;background:linear-gradient(90deg,#07111e,#267bff);border-radius:20px 20px 8px 8px;filter:drop-shadow(0 0 13px #168cff);transform:skewY(-9deg) rotate(10deg)}
+    .player:before{content:"";position:absolute;width:28px;height:28px;border-radius:50%;background:#d5a17e;top:-25px;left:2px}
+    .player:after{content:"";position:absolute;width:70px;height:5px;background:#d8f8ff;right:-58px;top:7px;transform:rotate(-30deg);border-radius:8px;box-shadow:0 0 8px #5beaff}
+    .player-one{left:29%}.player-two{right:24%;transform:scale(.8) skewY(8deg);background:linear-gradient(90deg,#151525,#a05cff)}
+    .tae-scene{background:radial-gradient(ellipse at 50% 55%,rgba(255,57,120,.25),transparent 42%),linear-gradient(145deg,#10152e,#080b1a 60%,#18254c)}
+    .tae-arena{position:absolute;inset:0;perspective:700px;background:repeating-linear-gradient(0deg,transparent 0 44px,rgba(95,150,255,.08) 45px 46px),radial-gradient(ellipse at 50% 100%,rgba(37,121,255,.25),transparent 60%)}
+    .tae-ring{position:absolute;left:13%;right:13%;height:150px;bottom:22%;border:2px solid rgba(95,174,255,.8);transform:rotateX(65deg);box-shadow:0 0 35px rgba(56,135,255,.4),inset 0 0 35px rgba(56,135,255,.18)}
+    .tae-fighter{position:absolute;bottom:30%;width:44px;height:112px;border-radius:18px 18px 7px 7px;background:linear-gradient(90deg,#f2f5ff,#9eb5db);filter:drop-shadow(0 0 18px rgba(70,154,255,.6));transform:skewY(-12deg) rotate(-12deg)}
+    .tae-fighter:before{content:"";position:absolute;left:7px;top:-34px;width:30px;height:30px;border-radius:50%;background:#b87d60;box-shadow:0 0 0 5px #17223d}
+    .tae-fighter:after{content:"";position:absolute;left:20px;top:14px;width:100px;height:13px;border-radius:20px;background:#e7edf8;transform:rotate(-28deg);transform-origin:left;box-shadow:0 0 8px #7bdfff}
+    .tae-fighter span{position:absolute;bottom:-56px;left:7px;width:13px;height:62px;border-radius:12px;background:#dce8ff;transform:rotate(18deg);box-shadow:25px -4px 0 #dce8ff}
+    .fighter-blue{left:27%;transform:skewY(-10deg) rotate(-14deg)}.fighter-red{right:26%;transform:scaleX(-1) skewY(-10deg) rotate(-14deg);filter:drop-shadow(0 0 18px rgba(255,63,113,.5))}
+    .fighter-red:before{background:#8f5c48}.fighter-red:after{background:#e5eaf4;box-shadow:0 0 0 4px #e34d6e}
+    .tae-label{position:absolute;top:22px;left:0;right:0;text-align:center;color:#8fefff;font:10px "DM Mono";letter-spacing:.18em}
+    .belt-panel{display:grid;grid-template-columns:.75fr 1.25fr;gap:25px;padding:25px;border:1px solid var(--line);border-radius:22px;background:var(--panel);align-items:center;margin-bottom:18px}
+    .belt-panel h3{font-size:1.5rem;margin:8px 0}.belt-panel p{font-size:12px;line-height:1.7;color:var(--muted);margin:0}
+    .belt-ladder{display:flex;align-items:center;gap:7px;flex-wrap:wrap}.belt-step{font:700 10px "DM Mono";padding:9px 10px;border-radius:8px;background:#eee;color:#111;box-shadow:0 5px 14px #0002;position:relative}.belt-step small{display:block;font-size:8px;margin-top:4px}
+    .belt-step.yellow{background:#f0d44c}.belt-step.green,.belt-step.green-one{background:#239b65;color:white}.belt-step.blue,.belt-step.blue-one{background:#2866d7;color:white}.belt-step.red,.belt-step.red-one{background:#cf354d;color:white}.belt-step.black{background:#111;color:white;border:1px solid #777}.belt-step.current-belt{outline:2px solid var(--cyan);outline-offset:3px;box-shadow:0 0 20px rgba(87,228,245,.4)}
+    .belt-arrow{color:var(--cyan);font-size:12px}
+    @media(max-width:850px){.sports-scenes{grid-template-columns:1fr}.belt-panel{grid-template-columns:1fr}}
+    @media(max-width:560px){.sport-scene{height:330px}.scene-overlay{left:18px;right:18px}.belt-ladder{gap:5px}.belt-step{padding:8px 7px;font-size:9px}}
+
+    @media(max-width:850px){.navlinks{display:none;position:absolute;top:76px;left:0;right:0;padding:22px;background:var(--nav);border-bottom:1px solid var(--line);flex-direction:column;gap:20px}.navlinks.open{display:flex}.menu-btn{display:block}.hero-grid{grid-template-columns:1fr;gap:5px}.hero{padding-top:130px}.visual{height:480px;min-height:0;max-width:600px;width:100%;margin:0 auto}.hero h1{font-size:clamp(3.6rem,13vw,6.2rem)}.about-grid{grid-template-columns:1fr;gap:25px}.cards{grid-template-columns:1fr 1fr}.event-panel{grid-template-columns:1fr}.event-art{min-height:260px}.gallery{grid-template-columns:repeat(3,1fr)}.split-head{display:block}.split-head .lead{margin-top:15px}}
+    @media(max-width:560px){.wrap{width:min(100% - 30px,1160px)}.section{padding:78px 0}.nav{height:66px}.navlinks{top:66px}.brand{font-size:16px}.hero{padding-top:110px;min-height:auto}.hero-meta{gap:17px;flex-wrap:wrap;margin-top:35px}.visual{height:390px}.portrait-frame{width:245px}.tag-a{left:0;top:15%}.tag-b{right:0;bottom:13%}.gateway,.contact{padding:30px 22px}.year-row{grid-template-columns:22px 75px 1fr;gap:11px}.year-row .status{grid-column:3}.cards{grid-template-columns:1fr}.info-card{min-height:0}.school-grid{grid-template-columns:1fr}.school-photo,.school-photo img{min-height:220px}.gallery{grid-template-columns:repeat(2,1fr);grid-auto-rows:145px}.gallery-item:nth-child(3n+1){grid-row:span 1}.event-panel{padding:18px}.contact h2{font-size:2.5rem}}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+  
+    .gl{position:absolute;inset:0;z-index:2}.gl canvas{display:block}
+    .projects{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:18px}
+    .project{padding:0 0 24px;transform-style:preserve-3d;transition:transform .2s,border-color .3s}
+    .project .model{height:190px;position:relative;margin-bottom:16px;background:radial-gradient(circle at 50% 55%,rgba(70,154,255,.22),transparent 65%)}
+    .project h3,.project p,.project .event-label{margin-left:24px;margin-right:24px}.project .event-label{margin-bottom:12px}
+    .lightbox{border:0;padding:0;background:transparent;max-width:92vw}.lightbox img{max-width:92vw;max-height:88vh;border-radius:16px;display:block}.lightbox::backdrop{background:rgba(0,0,0,.85)}.gallery-item{cursor:zoom-in}
+    @keyframes orbit2{from{transform:rotateX(70deg) rotateZ(45deg)}to{transform:rotateX(70deg) rotateZ(405deg)}}.orbital.two{animation-name:orbit2}
+    @media(max-width:850px){.projects{grid-template-columns:1fr 1fr}}@media(max-width:560px){.projects{grid-template-columns:1fr}}
+  
+    #intro{position:fixed;inset:0;z-index:200;background:radial-gradient(circle at 50% 45%,#0d2150,#02040c 70%);overflow:hidden;transition:opacity 1.4s;perspective:1100px}#intro[hidden]{display:none}#intro.out{opacity:0;pointer-events:none}
+    #intro canvas{position:absolute;inset:0}#skip{position:absolute;z-index:3;right:20px;bottom:22px;background:none;color:#cfe0ff;border:1px solid #ffffff33;border-radius:99px;padding:9px 16px;cursor:pointer;font-size:12px}
+    .shot{position:absolute;z-index:2;inset:0;margin:auto;width:min(330px,74vw);height:min(440px,62vh);object-fit:contain;padding:8px;background:#0a1430ee;border:1px solid #57e4f577;border-radius:20px;box-shadow:0 30px 90px #000,0 0 50px #2f7bff55;opacity:0;transform:translateZ(-400px) rotateY(35deg);transition:.55s cubic-bezier(.2,.8,.2,1)}.shot.on{opacity:1;transform:none}.shot.gone{opacity:0;transform:translateZ(200px) rotateY(-30deg);filter:blur(8px)}
+    .orbit-sec{height:420vh;position:relative}.orbit-pin{position:sticky;top:0;height:100svh;display:grid;place-items:center;overflow:hidden}
+    .hub{position:relative;width:min(560px,86vw);aspect-ratio:1}.hub svg{position:absolute;inset:0;width:100%;height:100%}.hub line,.hub circle{stroke:var(--line);stroke-width:.4;fill:none;transition:.4s}.hub line.on{stroke:var(--cyan);stroke-width:.9}
+    .core{position:absolute;inset:36%;border-radius:50%;display:grid;place-items:center;font:700 clamp(2rem,7vw,3.6rem) "Space Grotesk";background:var(--bg2);border:1px solid var(--cyan);box-shadow:0 0 50px rgba(87,228,245,.35);color:var(--cyan);transition:transform .6s}
+    .node{position:absolute;transform:translate(-50%,-50%);padding:9px 13px;border-radius:99px;border:1px solid var(--line);background:var(--bg2);font-size:12px;white-space:nowrap;transition:.4s}.node.on{border-color:var(--cyan);color:var(--cyan);transform:translate(-50%,-50%) scale(1.2)}
+    .orbit-text{position:absolute;bottom:6vh;text-align:center;width:min(520px,90vw);color:var(--muted);line-height:1.6}
+    .rail{position:fixed;right:16px;top:50%;transform:translateY(-50%);z-index:40;display:flex;flex-direction:column;gap:16px;border-right:1px solid var(--line);padding-right:10px}.rail a{font-size:10px;color:var(--muted);text-align:right;opacity:.6}.rail a.on{color:var(--cyan);opacity:1;font-weight:800}
+    @media(max-width:1350px){.rail{display:none}}
+  
+    .tae-arena{background:none}.tae-arena:before,.tae-arena:after{display:none}
+    .tabs{display:flex;flex-wrap:wrap;gap:8px;margin:28px 0 16px}.tabs button{padding:9px 16px;border-radius:99px;border:1px solid var(--line);background:none;color:var(--muted);cursor:pointer}.tabs button.on{border-color:var(--cyan);color:var(--cyan)}
+    .photos{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:14px}.photos figure{margin:0;border:1px solid var(--line);border-radius:18px;overflow:hidden}.photos img{width:100%;height:230px;object-fit:contain;display:block;cursor:zoom-in}.photos figcaption{padding:8px 12px;font-size:12px;color:var(--muted)}
+    .video{display:block;width:auto;height:auto;max-width:100%;max-height:80vh;margin:0 auto;border-radius:22px;border:1px solid var(--line);background:#000}
+      #music{position:fixed;left:16px;bottom:18px;z-index:300;padding:10px 15px;border-radius:99px;border:1px solid var(--cyan);background:#07132ae6;color:#dffaff;font-size:12px;cursor:pointer}
+      #go{position:absolute;z-index:4;left:50%;bottom:16%;transform:translateX(-50%);padding:14px 28px;border-radius:99px;border:1px solid #57e4f5;background:#07132ae6;color:#dffaff;font-weight:700;cursor:pointer;box-shadow:0 0 30px #57e4f566;white-space:nowrap}
+    #iname{position:absolute;z-index:3;left:0;right:0;bottom:18%;text-align:center;color:#dffaff;font:700 clamp(1.4rem,6vw,3.4rem) "Space Grotesk",sans-serif;letter-spacing:.18em;text-shadow:0 0 30px #2f7bff;opacity:0;transform:scale(1.4);transition:.9s}#iname.on{opacity:1;transform:none}
+      .dtag-model{position:relative;min-height:340px;background:radial-gradient(circle at 50% 60%,rgba(70,154,255,.25),transparent 68%)}
+  </style>
+</head>
+<body>
+  <div id="intro" hidden><button id="skip">Skip intro</button><button id="go">▶ Tap to start</button><div id="iname">DIVYANSHU GUPTA</div></div>
+  <script>
+    (()=>{const i=document.getElementById("intro");let seen;try{seen=sessionStorage.getItem("intro")}catch(e){}
+    if(matchMedia("(prefers-reduced-motion: reduce)").matches)return;
+    i.hidden=false;document.documentElement.style.overflow="hidden";
+    window.endIntro=()=>{if(i.hidden)return;i.classList.add("out");document.documentElement.style.overflow="";try{sessionStorage.setItem("intro",1)}catch(e){}setTimeout(()=>i.hidden=true,1500)};
+    document.getElementById("skip").onclick=endIntro;setTimeout(endIntro,60000)})();
+  </script>
+  <div class="progress" id="progress"></div><div class="cursor-glow" id="glow"></div>
+  <header class="topbar"><div class="wrap nav">
+    <a class="brand" href="#home">DIVYANSHU<span>.</span></a>
+    <nav class="navlinks" id="navlinks"><a href="#about">ABOUT</a><a href="#work">PROJECTS</a><a href="#journey">JOURNEY</a><a href="#sports">SPORTS</a><a href="#events">EVENTS</a><a href="#school">SCHOOL</a><a href="#dtag">DTAG</a><a href="#awards">AWARDS</a><a href="#gallery">GALLERY</a></nav>
+    <div class="nav-actions"><button class="iconbtn" id="themeBtn" aria-label="Toggle theme">☼</button><button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button></div>
+  </div></header>
+  <main>
+    <section class="hero" id="home"><div class="wrap hero-grid">
+      <div class="hero-text">
+        <div class="eyebrow mono">PERSONAL PORTFOLIO / 2026</div>
+        <h1>Divyanshu<br><span class="outline">Gupta.</span></h1>
+        <div class="mono">YOUNG DEVELOPER & TECHNOLOGY INNOVATOR</div>
+        <p class="hero-copy">Engineering ideas. Building possibilities. Innovating tomorrow. I’m a student exploring the world of technology, creativity and disciplined learning — one experiment at a time.</p>
+        <div class="cta-row"><a class="btn primary" href="#about">Discover my journey <span>↗</span></a><a class="btn secondary" href="https://youngdev-hub.vercel.app" target="_blank" rel="noopener">Explore YoungDev Hub ↗</a></div>
+        <div class="hero-meta"><div>FOCUS<strong>AI · Robotics · Technology</strong></div><div>LEARNING<strong>Class 8 · 2026–27</strong></div><div>BEYOND TECH<strong>Taekwondo · Badminton</strong></div></div>
+      </div>
+      <div class="visual" id="visual">
+        <div class="orbital"></div><div class="orbital two"></div>
+        <div class="portrait-frame"><img src="https://i.postimg.cc/P5SJfrj5/file-00000000c31c8211a1a4e30f6e12c0b1.png" alt="Divyanshu Gupta portrait" /></div>
+        <div class="float-tag tag-a"><span class="mono">CURRENT MODE</span><b>Always learning ↗</b></div>
+        <div class="float-tag tag-b"><span class="mono">MINDSET</span><b>Build. Learn. Improve.</b></div>
+      </div>
+    </div><div class="scroll-cue">SCROLL TO EXPLORE</div></section>
+
+    <section class="orbit-sec" id="orbit" aria-label="My focus areas"><div class="orbit-pin"><div class="hub"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="41"/><line x1="50" y1="50" x2="50.0" y2="9.0"/><line x1="50" y1="50" x2="85.5" y2="29.5"/><line x1="50" y1="50" x2="85.5" y2="70.5"/><line x1="50" y1="50" x2="50.0" y2="91.0"/><line x1="50" y1="50" x2="14.5" y2="70.5"/><line x1="50" y1="50" x2="14.5" y2="29.5"/></svg><div class="core">DG</div><span class="node" style="left:50.0%;top:9.0%" data-d="Exploring how AI can solve real problems and help people learn.">AI</span><span class="node" style="left:85.5%;top:29.5%" data-d="Experimenting with machines that sense and act.">Robotics</span><span class="node" style="left:85.5%;top:70.5%" data-d="Building websites and the services behind them.">Web</span><span class="node" style="left:50.0%;top:91.0%" data-d="Learning IoT with boards like the ESP32.">Electronics</span><span class="node" style="left:14.5%;top:70.5%" data-d="Taekwondo and badminton for focus and discipline.">Sports</span><span class="node" style="left:14.5%;top:29.5%" data-d="Improving step by step, one experiment at a time.">Learning</span></div><p class="orbit-text" id="orbitText"></p></div></section>
+    <section class="section" id="about"><div class="wrap about-grid">
+      <div class="reveal"><div class="eyebrow mono">01 / ABOUT</div><h2>A curious mind.<br><span class="gradient">A builder’s mindset.</span></h2><div class="about-card"><div class="big-num">01<span style="font-size:1.7rem">/∞</span></div><p>Every new idea is a chance to learn something, test it and make it better.</p></div></div>
+      <div class="reveal"><p class="lead">I’m Divyanshu Gupta, a student and young developer interested in how technology can solve real-world problems. My learning journey brings together software, electronics, AI, robotics and hands-on experimentation.</p><p class="lead">I enjoy turning curiosity into practical work, documenting what I learn and exploring how different technologies can work together. Outside the screen, sports help me practise patience, focus and discipline.</p><div class="pill-row"><span class="pill">Artificial Intelligence</span><span class="pill">Robotics</span><span class="pill">Software</span><span class="pill">IoT & Electronics</span><span class="pill">Creative Technology</span><span class="pill">Continuous Learning</span></div></div>
+    </div></section>
+
+    <section class="section" id="work"><div class="wrap"><div class="gateway reveal"><div class="gateway-content"><div class="eyebrow mono">02 / MY WORK — SEPARATE SHOWCASE</div><h2>Ideas deserve<br><span class="gradient">their own space.</span></h2><p>Here is what I am building, planning and imagining. More of my work is on YoungDev Hub.</p><a class="btn primary" href="https://youngdev-hub.vercel.app" target="_blank" rel="noopener">Open YoungDev Hub <span>↗</span></a></div></div><div class="projects"><article class="info-card project reveal"><div class="model" data-model="hub" aria-hidden="true"></div><span class="event-label">Building</span><h3>YoungDev Hub</h3><p>A platform to showcase projects, with a backend on Cloudflare Workers and a Neon PostgreSQL database.</p></article><article class="info-card project reveal"><div class="model" data-model="water" aria-hidden="true"></div><span class="event-label">Building</span><h3>Smart Water ATM</h3><p>A coin-operated water vending machine built around an ESP32.</p><p><b>How it is planned to work:</b> a coin acceptor reads the coin, the ESP32 starts dispensing, a flow meter (to be fitted) measures the water, and a camera records a 5-second clip.</p><p><b>Control and records:</b> the owner can switch it on or off over the ESP32’s own Wi-Fi, with date, time and amount logs planned in Firebase.</p></article><article class="info-card project reveal"><div class="model" data-model="server" aria-hidden="true"></div><span class="event-label">Planning</span><h3>My own home server</h3><p>Turning my laptop into a small database and file server that my websites can use.</p></article><article class="info-card project reveal"><div class="model" data-model="ai" aria-hidden="true"></div><span class="event-label">Exploring</span><h3>AI study teacher</h3><p>A local AI helper that explains chapters step by step with diagrams.</p></article><article class="info-card project reveal"><div class="model" data-model="sign" aria-hidden="true"></div><span class="event-label">Idea</span><h3>Sign language to voice</h3><p>A tool to help deaf and mute people communicate using a camera and speech.</p></article></div></div></section>
+
+    <section class="section" id="journey"><div class="wrap"><div class="split-head reveal"><div><div class="eyebrow mono">03 / ACADEMIC JOURNEY</div><h2>Learning, year<br>by <span class="gradient">year.</span></h2></div><p class="lead">A timeline of my school journey. The current academic year is highlighted automatically using the April–March school calendar.</p></div><div class="timeline reveal" id="timeline"></div></div></section>
+
+    <section class="section" id="sports"><div class="wrap"><div class="eyebrow mono">04 / BEYOND THE SCREEN</div><h2>Discipline is a <span class="gradient">superpower.</span></h2><p class="lead" style="margin-bottom:38px">Technology develops the mind. Sports develop discipline. Both inspire continuous improvement.</p>
+      <div class="sports-scenes">
+        <article class="sport-scene badminton-scene reveal">
+                    <div class="scene-overlay"><span class="event-label">COURT / 01</span><h3>Badminton Arena</h3><p>I enjoy playing badminton at home. It helps my focus and coordination.</p></div>
+          <div class="gl" id="badminton"></div>
+        </article>
+        <article class="sport-scene tae-scene reveal">
+          <div class="tae-arena">
+            <div class="gl" id="taekwondo"></div>
+            <div class="tae-label">CONTROLLED SPARRING · PROTECTIVE GEAR</div>
+          </div>
+          <div class="scene-overlay"><span class="event-label">DOJANG / 02</span><h3>Taekwondo Arena</h3><p>Taekwondo teaches me focus, respect and discipline. Current belt: Green.</p></div>
+        </article>
+      </div>
+      <div class="belt-panel reveal"><div><div class="mono">BELT PROGRESSION</div><h3>My Taekwondo journey</h3><p>Current level is highlighted. Future belts are shown as progression milestones, not completed achievements.</p></div>
+        <div class="belt-ladder">
+          <span class="belt-step white">White</span><span class="belt-arrow">→</span><span class="belt-step yellow">Yellow</span><span class="belt-arrow">→</span><span class="belt-step green current-belt">Green <small>CURRENT</small></span><span class="belt-arrow">→</span><span class="belt-step green-one">Green-One</span><span class="belt-arrow">→</span><span class="belt-step blue">Blue</span><span class="belt-arrow">→</span><span class="belt-step blue-one">Blue-One</span><span class="belt-arrow">→</span><span class="belt-step red">Red</span><span class="belt-arrow">→</span><span class="belt-step red-one">Red-One</span><span class="belt-arrow">→</span><span class="belt-step black">Black</span>
+        </div>
+      </div>
+      <div class="cards" style="margin-top:18px"><article class="info-card reveal"><div class="card-icon">🏸</div><h3>Badminton</h3><p>A sport I enjoy playing at home — a fun way to practise coordination and focus.</p></article><article class="info-card reveal"><div class="card-icon">🥋</div><h3>Taekwondo</h3><p>Practising martial arts with an emphasis on respect, control and consistency.</p></article><article class="info-card reveal"><div class="card-icon">◎</div><h3>Growth mindset</h3><p>Learning step by step, staying curious and improving through practice.</p></article></div>
+    </div></section>
+
+    <section class="section" id="events"><div class="wrap"><div class="eyebrow mono">05 / EVENTS & INITIATIVES</div><h2>Taking ideas <span class="gradient">into the world.</span></h2><p class="lead" style="margin-bottom:35px">A space for exhibitions, event participation, demonstrations and behind-the-scenes moments.</p>
+      <div class="event-panel reveal"><div class="event-art"><div class="event-mark">TECH RPM<small>INNOVATING TODAY · ENGINEERING TOMORROW</small></div></div><div class="event-copy"><span class="event-label">Upcoming initiative · 2027</span><h3>Technology & Research Projects — RPM</h3><p>TECH RPM is an innovation exhibition initiative focused on AI, robotics and emerging technology.</p><p style="font-size:12px">This section is ready for verified event photos, dates and participation updates as they become available.</p></div></div>
+    </div></section>
+
+    <section class="section" id="school"><div class="wrap"><div class="eyebrow mono">06 / SCHOOL SHOWCASE</div><h2>My learning <span class="gradient">environment.</span></h2><p class="lead" style="margin-bottom:34px">A personal student showcase connected to my school journey.</p>
+      <div class="school-grid reveal"><div class="school-photo"><img src="https://i.postimg.cc/fW6S9b1Q/file-00000000e55c8207b43733c9535d0f5c.png" alt="RPM Academy school image" loading="lazy"></div><div class="school-copy"><img class="school-logo" src="https://i.postimg.cc/J0BsXYV5/IMG-20260904-161259-744.jpg" alt="RPM Academy logo" loading="lazy"><div class="mono">SCHOOL SHOWCASE</div><h3 style="font:700 1.8rem 'Space Grotesk';margin:10px 0">RPM ACADEMY</h3><p>This is a personal portfolio section celebrating my student journey. It is not an official school website or an official endorsement. School details and achievements will only be added when verified.</p></div></div>
+    <div class="info-card reveal" style="margin-top:18px"><h3>About RPM Academy</h3><p>RPM Academy is the school I showcase here. It has several campuses in Gorakhpur. Visit the school website to learn more.</p><p><a class="btn" href="https://rpmacademy.vercel.app" target="_blank" rel="noopener">Visit RPM Academy ↗</a></p></div></div></section>
+
+    <section class="section" id="dtag"><div class="wrap"><div class="eyebrow mono">DTAG TAEKWONDO CLUB</div><h2>My belt <span class="gradient">exam.</span></h2><p class="lead" style="margin-bottom:28px">A video from my DTAG Taekwondo Club exam.</p><div class="school-grid reveal" style="margin-bottom:24px"><div class="dtag-model" data-model="tkd" aria-label="3D Taekwondo athlete with a green belt" role="img"></div><div class="school-copy"><span class="event-label">Taekwondo training</span><h3>DTAG Taekwondo Club</h3><p>This is where my Taekwondo journey is showcased. My current belt is Green, and the sport teaches me focus, respect and discipline.</p><p><a class="btn" href="https://dtag.vercel.app" target="_blank" rel="noopener">Visit DTAG ↗</a></p></div></div><video class="video" controls autoplay muted loop playsinline preload="auto" src="https://raw.githubusercontent.com/shravankumargupta15071987-hue/Host-video-/f56d98b6dd24f877a4fc777fcd4d42d4e44da01a/1000137920-compressed.mp4"></video></div></section>
+    <section class="section" id="awards"><div class="wrap"><div class="eyebrow mono">ACHIEVEMENTS</div><h2>Shields and <span class="gradient">certificates.</span></h2><div class="tabs" id="tabs"></div><div class="photos" id="photos"></div></div></section>
+    <section class="section" id="gallery"><div class="wrap"><div class="split-head reveal"><div><div class="eyebrow mono">07 / PERSONAL GALLERY</div><h2>Moments beyond<br><span class="gradient">the code.</span></h2></div><p class="lead">A visual collection of personal moments and interests. More verified event, learning and sports photographs can be added over time.</p></div>
+      <div class="info-card"><p>New memories coming soon.</p></div>
+    </div></section>
+
+    <section class="section" id="contact"><div class="wrap"><div class="contact reveal"><div class="eyebrow mono" style="justify-content:center">08 / CONNECT</div><h2>Curiosity creates the <span class="gradient">next possibility.</span></h2><p>Thanks for exploring my journey. This portfolio will grow as I learn, build, participate and discover new interests.</p><a class="btn primary" href="https://youngdev-hub.vercel.app" target="_blank" rel="noopener">Visit YoungDev Hub ↗</a></div></div></section>
+  </main>
+  <footer class="footer"><div class="wrap footer-inner"><span>© <span id="yearNow"></span> Divyanshu Gupta</span><span>ENGINEERING IDEAS · BUILDING POSSIBILITIES</span><a href="#home">BACK TO TOP ↑</a></div></footer>
+  <script>
+    const academic = [
+      [2017,"L.K.G"],[2018,"U.K.G"],[2019,"Class 1"],[2020,"Class 2"],[2021,"Class 3"],[2022,"Class 4"],[2023,"Class 5"],[2024,"Class 6"],[2025,"Class 7"],[2026,"Class 8"],[2027,"Class 9"],[2028,"Class 10"],[2029,"Class 11"],[2030,"Class 12"]
+    ];
+    function indiaAcademicYear(){
+      const parts = new Intl.DateTimeFormat("en-GB",{timeZone:"Asia/Kolkata",year:"numeric",month:"numeric"}).formatToParts(new Date());
+      const year = Number(parts.find(p=>p.type==="year").value);
+      const month = Number(parts.find(p=>p.type==="month").value);
+      return year - (month < 4 ? 1 : 0);
+    }
+    const currentStart = indiaAcademicYear();
+    const timeline = document.getElementById("timeline");
+    academic.forEach(([year,grade])=>{
+      const state = year===currentStart ? "CURRENT" : year<currentStart ? "COMPLETED" : "UPCOMING";
+      const row=document.createElement("div");
+      row.className="year-row"+(year===currentStart?" current":"");
+      row.innerHTML=`<span class="dot"></span><span class="year">${year}–${String(year+1).slice(-2)}</span><span class="grade">${grade}</span><span class="status">${state}</span>`;
+      timeline.appendChild(row);
+    });
+    if(currentStart>2030){
+      const row=document.createElement("div");row.className="year-row current";
+      row.innerHTML='<span class="dot"></span><span class="year">2030–31</span><span class="grade">Class 12 completed</span><span class="status">MILESTONE</span>';
+      timeline.appendChild(row);
+    }
+    document.getElementById("yearNow").textContent=new Date().getFullYear();
+    const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add("visible");observer.unobserve(e.target)}}),{threshold:.12});
+    document.querySelectorAll(".reveal").forEach(el=>observer.observe(el));
+    const progress=document.getElementById("progress");
+    window.addEventListener("scroll",()=>{const max=document.documentElement.scrollHeight-innerHeight;progress.style.width=(max>0?scrollY/max*100:0)+"%"},{passive:true});
+    const themeBtn=document.getElementById("themeBtn");
+    themeBtn.addEventListener("click",()=>{const light=document.documentElement.getAttribute("data-theme")==="light";document.documentElement.setAttribute("data-theme",light?"dark":"light");themeBtn.textContent=light?"☼":"☾";});
+    const menuBtn=document.getElementById("menuBtn"),nav=document.getElementById("navlinks");
+    menuBtn.addEventListener("click",()=>nav.classList.toggle("open"));
+    nav.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>nav.classList.remove("open")));
+    const glow=document.getElementById("glow");
+    window.addEventListener("pointermove",e=>{glow.style.left=e.clientX+"px";glow.style.top=e.clientY+"px"},{passive:true});
+    const visual=document.getElementById("visual");
+    if(!matchMedia("(prefers-reduced-motion: reduce)").matches && matchMedia("(pointer:fine)").matches){
+      visual.addEventListener("pointermove",e=>{const r=visual.getBoundingClientRect();const x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;visual.querySelector(".portrait-frame").style.transform=`rotateY(${-7+x*12}deg) rotateX(${3-y*9}deg) translateY(${-y*5}px)`;});
+      visual.addEventListener("pointerleave",()=>visual.querySelector(".portrait-frame").style.transform="rotateY(-7deg) rotateX(3deg)");
+    }
+  </script>
+
+  <dialog class="lightbox" id="lightbox"><img alt=""></dialog>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script>
+  (()=>{
+    const box=document.getElementById("lightbox");
+    document.querySelectorAll(".gallery-item").forEach(g=>{g.tabIndex=0;const open=()=>{const i=g.querySelector("img");box.firstElementChild.src=i.src;box.firstElementChild.alt=i.alt;box.showModal()};g.onclick=open;g.onkeydown=e=>{if(e.key==="Enter")open()}});
+    box.onclick=()=>box.close();
+    if(!window.THREE)return;
+    const still=matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const mat=c=>new THREE.MeshStandardMaterial({color:c,roughness:.55});
+    const add=(p,geo,c,x=0,y=0,z=0)=>{const m=new THREE.Mesh(geo,mat(c));m.position.set(x,y,z);p.add(m);return m};
+    const cube=(p,w,h,d,c,x,y,z)=>add(p,new THREE.BoxGeometry(w,h,d),c,x,y,z);
+    const ball=(p,r,c,x,y,z)=>add(p,new THREE.SphereGeometry(r,20,16),c,x,y,z);
+    const rod=(p,r,h,c,x,y,z)=>add(p,new THREE.CylinderGeometry(r,r,h,14),c,x,y,z);
+
+    function stage(el,cam,look,build){
+      let r;try{r=new THREE.WebGLRenderer({antialias:true,alpha:true})}catch(e){el.textContent="3D view is not supported on this device.";return}
+      r.setPixelRatio(Math.min(devicePixelRatio,2));el.appendChild(r.domElement);
+      const sc=new THREE.Scene(),world=new THREE.Group(),c=new THREE.PerspectiveCamera(38,1,.1,100);
+      c.position.set(...cam);c.lookAt(...look);sc.add(world,new THREE.HemisphereLight(0xffffff,0x334466,.95));
+      const sun=new THREE.DirectionalLight(0xffffff,.6);sun.position.set(3,6,4);sc.add(sun);
+      const update=build(world);let t=0,last=0,on=false,id=0,tilt=0;
+      const draw=()=>r.render(sc,c);
+      new ResizeObserver(()=>{const w=el.clientWidth,h=el.clientHeight;r.setSize(w,h);c.aspect=w/h;c.zoom=Math.min(1,c.aspect/1.25);c.updateProjectionMatrix();draw()}).observe(el);
+      const host=el.parentElement;
+      host.addEventListener("pointermove",e=>{const b=host.getBoundingClientRect();tilt=((e.clientX-b.left)/b.width-.5)*.7},{passive:true});
+      host.addEventListener("pointerleave",()=>tilt=0);
+      const loop=now=>{const dt=Math.min((now-last)/1000,.05);last=now;t+=dt;update(t,dt);world.rotation.y+=(tilt-world.rotation.y)*Math.min(1,dt*5);draw();id=requestAnimationFrame(loop)};
+      update(.6,1);
+      if(!still)new IntersectionObserver(([e])=>{if(e.isIntersecting&&!on){on=true;last=performance.now();id=requestAnimationFrame(loop)}else if(!e.isIntersecting){on=false;cancelAnimationFrame(id)}}).observe(el);
+    }
+
+    function person(p,shirt,pants,belt){
+      const g=new THREE.Group();p.add(g);
+      cube(g,.38,.75,.5,shirt,0,1.38,0);cube(g,.41,.1,.53,belt,0,1.05,0);ball(g,.23,0xc98f6b,0,2.02,0);ball(g,.235,0x1b1412,-.04,2.08,0);
+      const limb=(y,z,len,r,c)=>{const j=new THREE.Group();j.position.set(0,y,z);g.add(j);rod(j,r,len,c,0,-len/2,0);ball(j,r*1.3,c,0,-len,0);return j};
+      return{g,legL:limb(1,-.17,.95,.11,pants),legR:limb(1,.17,.95,.11,pants),armL:limb(1.68,-.34,.72,.08,shirt),armR:limb(1.68,.34,.72,.08,shirt)};
+    }
+
+    const bd=document.getElementById("badminton");
+    stage(bd,[0,4.6,9.5],[0,-.3,0],w=>{
+      cube(w,8,.05,4,0x12724f,0,-.03,0);
+      [-2,-1.6,1.6,2].forEach(z=>cube(w,8,.02,.04,0xffffff,0,.01,z));
+      [-4,-1.3,1.3,4].forEach(x=>cube(w,.04,.02,4,0xffffff,x,.01,0));
+      [-2.1,2.1].forEach(z=>rod(w,.05,1.6,0xdddddd,0,.8,z));
+      for(let i=0;i<5;i++)cube(w,.02,.02,4.2,0xbfe9ff,0,.85+i*.17,0);
+      for(let i=0;i<=20;i++)cube(w,.015,.7,.015,0xbfe9ff,0,1.19,-2+i*.2);
+      const ps=[person(w,0x267bff,0x0b1730,0x57e4f5),person(w,0xa05cff,0x191325,0xffffff)];
+      ps.forEach((p,i)=>{p.g.position.x=i?2.9:-2.9;p.g.rotation.y=i?Math.PI:0;
+        rod(p.armR,.025,.5,0xdddddd,0,-.95,0);const h=add(p.armR,new THREE.TorusGeometry(.2,.025,8,24),0x57e4f5,0,-1.4,0);h.rotation.y=Math.PI/2});
+      const shuttle=new THREE.Group();w.add(shuttle);ball(shuttle,.09,0xffffff);
+      add(shuttle,new THREE.ConeGeometry(.16,.25,14,1,true),0xffffff,0,.15,0).rotation.x=Math.PI;
+      const aim=n=>Math.sin(n*2.1)*1.1;
+      return(t,dt)=>{
+        const n=Math.floor(t/1.3),p=t/1.3-n,from=n%2,to=1-from,x=i=>i?2.2:-2.2;
+        shuttle.position.set(x(from)+(x(to)-x(from))*p,1.7+6.4*p*(1-p),aim(n)+(aim(n+1)-aim(n))*p);
+        shuttle.rotation.z=Math.atan2((x(to)-x(from)),6.4*(1-2*p))*-1;
+        ps.forEach((q,i)=>{
+          const target=i===to?aim(n+1):0,move=(target-q.g.position.z)*Math.min(1,dt*5);q.g.position.z+=move;
+          const near=i===to?p:1-p,swing=Math.max(0,(near-.75)*4),step=Math.sin(t*11)*Math.min(.45,Math.abs(target-q.g.position.z));
+          q.armR.rotation.z=.7+swing*2;q.armL.rotation.z=-.5;q.legL.rotation.z=.2+step;q.legR.rotation.z=-.2-step;
+        });
+      };
+    });
+
+    const tk=document.getElementById("taekwondo");
+    stage(tk,[0,3,7.5],[0,.3,0],w=>{
+      cube(w,6,.1,4,0x1f3f8f,0,-.06,0);cube(w,4.6,.02,3,0xc23652,0,0,0);
+      const ps=[0x267bff,0xe34d6e].map((gear,i)=>{const p=person(w,0xf2f5ff,0xe4e9f5,0x239b65);cube(p.g,.42,.46,.54,gear,0,1.45,0);ball(p.g,.25,gear,-.03,2.1,0);p.g.rotation.y=i?Math.PI:0;return p});
+      return t=>{
+        const n=Math.floor(t/2.2),p=t/2.2-n,a=n%2;
+        const k=p>.25&&p<.75?Math.sin((p-.25)*2*Math.PI):0,e=k*k*(3-2*k),bounce=Math.abs(Math.sin(t*5))*.05*(1-e);
+        ps.forEach((q,i)=>{
+          const att=i===a,side=i?1:-1;
+          q.g.position.set(side*(1.15-(att?.3*e:-.12*e)),bounce,0);
+          q.legR.rotation.z=att?-.25+2.15*e:-.25;q.legL.rotation.z=.25-(att?.25*e:0);
+          q.g.rotation.z=att?side*.22*e:0;
+          q.armL.rotation.z=1+(att?-.6*e:1.1*e);q.armR.rotation.z=1.3+(att?-1.7*e:.9*e);
+        });
+      };
+    });
+
+    const models={
+      tkd:g=>{const p=person(g,0xf2f5ff,0xe4e9f5,0x239b65);p.g.position.y=-1.05;p.g.rotation.y=-Math.PI/2;p.armL.rotation.x=.5;p.armR.rotation.x=-.5;p.legL.rotation.x=.22;p.legR.rotation.x=-.22;add(g,new THREE.TorusGeometry(1.15,.035,8,48),0x57e4f5,0,-1.15,0).rotation.x=Math.PI/2},
+      hub:g=>[[-.55,0],[.55,0],[0,.95]].forEach(([x,y],i)=>cube(g,.9,.8,.9,[0x5c8dff,0x57e4f5,0xa58bff][i],x,y-.45,0)),
+      water:g=>{cube(g,1.4,2,.8,0x2563a8,0,0,0);cube(g,1,.4,.05,0x57e4f5,0,.6,.43);cube(g,.15,.3,.06,0x111a2d,.4,.1,.43);cube(g,.8,.6,.05,0x0a1430,-.1,-.45,.43);rod(g,.07,.25,0xdddddd,-.1,-.25,.55);rod(g,.18,.3,0x9be8ff,-.1,-.6,.55);ball(g,.07,0xffd166,.4,.35,.45)},
+      server:g=>[-.6,0,.6].forEach(y=>{cube(g,1.8,.45,1,0x33456e,0,y,0);[0,1,2].forEach(i=>ball(g,.06,0x57e4f5,-.65+i*.2,y,.52))}),
+      ai:g=>{cube(g,1.4,1.1,1,0xa58bff,0,0,0);[-.3,.3].forEach(x=>ball(g,.14,0xffffff,x,.1,.52));cube(g,.6,.08,.04,0x111a2d,0,-.25,.52);rod(g,.03,.4,0xdddddd,0,.75,0);ball(g,.12,0x57e4f5,0,1,0)},
+      sign:g=>{cube(g,.9,.8,.3,0xd5a17e,0,-.35,0);[-.33,-.11,.11,.33].forEach((x,i)=>rod(g,.09,[.7,.85,.8,.6][i],0xd5a17e,x,.4,0));rod(g,.1,.6,0xd5a17e,-.6,-.2,0).rotation.z=.9;[.9,1.15].forEach(r=>add(g,new THREE.TorusGeometry(r,.025,8,32,1.3),0x57e4f5,0,0,0).rotation.z=-.65)}
+    };
+    document.querySelectorAll("[data-model]").forEach(el=>stage(el,[0,1,5.6],[0,0,0],w=>{
+      const g=new THREE.Group();w.add(g);models[el.dataset.model](g);
+      return t=>{g.rotation.y=Math.sin(t*.8)*.7;g.position.y=Math.sin(t*1.6)*.08};
+    }));
+    if(!still&&matchMedia("(pointer:fine)").matches)document.querySelectorAll(".project").forEach(c=>{
+      c.addEventListener("pointermove",e=>{const b=c.getBoundingClientRect();c.style.transform=`perspective(800px) rotateX(${(.5-(e.clientY-b.top)/b.height)*8}deg) rotateY(${((e.clientX-b.left)/b.width-.5)*8}deg)`});
+      c.addEventListener("pointerleave",()=>c.style.transform="");
+    });
+  })();
+  </script>
+
+  <script>
+  (()=>{
+    const sec=document.getElementById("orbit"),nodes=[...sec.querySelectorAll(".node")],ls=sec.querySelectorAll("line"),core=sec.querySelector(".core"),txt=document.getElementById("orbitText");
+    const ids=["home","about","work","journey","sports","events","school","dtag","awards","gallery","contact"];
+    const rail=document.createElement("nav");rail.className="rail";rail.innerHTML=ids.map(i=>`<a href="#${i}">${i==="work"?"PROJECTS":i.toUpperCase()}</a>`).join("");document.body.appendChild(rail);
+    const onScroll=()=>{
+      const r=sec.getBoundingClientRect(),p=Math.min(.999,Math.max(0,-r.top/(r.height-innerHeight))),k=Math.floor(p*nodes.length);
+      nodes.forEach((n,i)=>{n.classList.toggle("on",i===k);ls[i].classList.toggle("on",i===k)});
+      const a=k*Math.PI/3-Math.PI/2;core.style.transform=`translate(${Math.cos(a)*18}%,${Math.sin(a)*18}%) rotateY(${k*360}deg)`;txt.textContent=nodes[k].dataset.d;
+      let cur="home";ids.forEach(i=>{if(document.getElementById(i).getBoundingClientRect().top<innerHeight*.4)cur=i});
+      [...rail.children].forEach(a=>a.classList.toggle("on",a.hash==="#"+cur));
+    };
+    addEventListener("scroll",onScroll,{passive:true});onScroll();
+
+    const box=document.getElementById("intro");
+    if(box.hidden)return;
+    let R;try{R=new THREE.WebGLRenderer({antialias:true,alpha:true})}catch(e){endIntro();return}
+    R.setPixelRatio(Math.min(devicePixelRatio,2));box.appendChild(R.domElement);
+    const S=new THREE.Scene(),C=new THREE.PerspectiveCamera(45,1,.1,100);
+    const size=()=>{R.setSize(innerWidth,innerHeight);C.aspect=innerWidth/innerHeight;C.zoom=Math.min(1,C.aspect/.9);C.updateProjectionMatrix()};size();addEventListener("resize",size);
+    S.add(new THREE.HemisphereLight(0xbfd4ff,0x050a18,.7));
+    [[0x2f7bff,-5,2,4],[0x57e4f5,5,-1,3],[0xffffff,1,5,6]].forEach(([c,x,y,z])=>{const l=new THREE.PointLight(c,1.2,30);l.position.set(x,y,z);S.add(l)});
+    const M=(c,m=.4)=>new THREE.MeshStandardMaterial({color:c,metalness:m,roughness:.3});
+    const add=(p,g,c,x=0,y=0,z=0,m)=>{const o=new THREE.Mesh(g,M(c,m));o.position.set(x,y,z);p.add(o);return o};
+    const B=(p,w,h,d,c,x,y,z,m)=>add(p,new THREE.BoxGeometry(w,h,d),c,x,y,z,m);
+    const Y=(p,r,h,c,x,y,z)=>add(p,new THREE.CylinderGeometry(r,r,h,16),c,x,y,z);
+    const O=(p,r,c,x,y,z)=>add(p,new THREE.SphereGeometry(r,16,12),c,x,y,z);
+    const T=(p,r,t,c,arc,x,y,z)=>add(p,new THREE.TorusGeometry(r,t,10,32,arc),c,x,y,z);
+
+    const logo=new THREE.Group();S.add(logo);
+    const ext={depth:.35,bevelEnabled:true,bevelSize:.05,bevelThickness:.08,curveSegments:32};
+    const D=new THREE.Shape();D.moveTo(-1.5,-1);D.lineTo(-.9,-1);D.absarc(-.9,0,1,-Math.PI/2,Math.PI/2,false);D.lineTo(-1.5,1);D.lineTo(-1.5,-1);
+    const hole=new THREE.Path();hole.moveTo(-1.15,-.65);hole.lineTo(-1.15,.65);hole.lineTo(-.9,.65);hole.absarc(-.9,0,.65,Math.PI/2,-Math.PI/2,true);hole.lineTo(-1.15,-.65);D.holes.push(hole);
+    add(logo,new THREE.ExtrudeGeometry(D,ext),0xc9d8f5,-.1,0,0,.75);
+    const G=new THREE.Shape(),a0=Math.PI*.22;G.absarc(.9,0,1,a0,Math.PI*2,false);G.lineTo(.9,0);G.lineTo(.9,-.3);G.lineTo(1.52,-.3);G.absarc(.9,0,.65,Math.PI*2-.45,a0,true);
+    add(logo,new THREE.ExtrudeGeometry(G,ext),0x57a8ff,.15,0,0,.75);
+    T(logo,2.35,.025,0x57e4f5,Math.PI*2,0,0,0);
+
+    const parts={
+      esp:g=>{B(g,1,1.8,.08,0x14222e);B(g,.7,.8,.14,0xb9c2cc,0,.2,.1,.9);[-.43,.43].forEach(x=>{for(let i=0;i<12;i++)B(g,.07,.07,.3,0xd9b24a,x,-.8+i*.14,0)});B(g,.3,.2,.16,0xb9c2cc,0,-.85,.1)},
+      uno:g=>{B(g,1.9,1.35,.08,0x0a6f8f);B(g,.45,.35,.3,0xc5ccd3,-.85,.35,.15,.9);B(g,.4,.3,.3,0x111111,-.85,-.35,.15);B(g,.8,.25,.14,0x14141a,.3,-.2,.1);[.57,-.57].forEach(y=>B(g,1.3,.1,.22,0x111111,.2,y,.12))},
+      sonar:g=>{B(g,1.6,.8,.08,0x1356a8);[-.4,.4].forEach(x=>{Y(g,.3,.35,0xc5ccd3,x,0,.2).rotation.x=1.57;Y(g,.2,.37,0x222222,x,0,.21).rotation.x=1.57})},
+      led:g=>{Y(g,.25,.45,0xff3b5c,0,0,0);O(g,.25,0xff3b5c,0,.22,0);[-.1,.1].forEach(x=>Y(g,.025,.8,0xcccccc,x,-.6,0))},
+      res:g=>{Y(g,.2,.8,0xd8b98a,0,0,0);[0x7a3b12,0x111111,0xc0392b,0xd4af37].forEach((c,i)=>Y(g,.21,.07,c,0,-.25+i*.16,0));Y(g,.025,1.8,0xcccccc,0,0,0)},
+      motor:g=>{Y(g,.42,.9,0x9aa3ad,0,0,0);Y(g,.43,.3,0xf0c230,0,-.3,0);Y(g,.07,.5,0xe8e8e8,0,.65,0)},
+      gear:g=>{T(g,.55,.16,0x8d99a8,Math.PI*2,0,0,0);for(let i=0;i<10;i++){const a=i*.628;B(g,.26,.2,.25,0x8d99a8,Math.cos(a)*.76,Math.sin(a)*.76,0).rotation.z=a}},
+      chip:g=>{B(g,.9,.9,.18,0x16161c);for(let i=0;i<6;i++){const q=-.35+i*.14;[[q,.52],[q,-.52],[.52,q],[-.52,q]].forEach(([x,y])=>B(g,.07,.07,.05,0xd0d0d0,x,y,0))}}
+    };
+    const symbols={
+      web:g=>{[-1,1].forEach(d=>[-1,1].forEach(v=>B(g,.55,.14,.18,0x57e4f5,d*.5,v*.18,0).rotation.z=-d*v*.65));B(g,.12,.9,.18,0xffffff).rotation.z=-.35},
+      phone:g=>{B(g,.7,1.3,.12,0x2bb673);B(g,.58,1.05,.14,0x071a12)},
+      ai:g=>{const q=[[0,0],[-.6,.45],[.6,.45],[-.6,-.45],[.6,-.45]];q.forEach(([x,y],i)=>{O(g,.17,0xa58bff,x,y,0);if(i)B(g,.75,.05,.05,0xcdbfff,x/2,y/2,0).rotation.z=Math.atan2(y,x)})},
+      bot:g=>{B(g,1,.75,.6,0x8fb1ff);[-.22,.22].forEach(x=>O(g,.1,0x0a1430,x,.05,.32));Y(g,.03,.35,0xcccccc,0,.55,0);O(g,.1,0x57e4f5,0,.75,0)},
+      cloud:g=>[[-.45,0,.36],[0,.2,.5],[.48,0,.34],[0,-.08,.4]].forEach(([x,y,r])=>O(g,r,0xdbe9ff,x,y,0)),
+      code:g=>{B(g,1.2,.85,.12,0x34466e);B(g,1.05,.68,.14,0x091225);[.18,0,-.18].forEach((y,i)=>B(g,.6-i*.12,.06,.17,0x57e4f5,-.1,y,0))},
+      iot:g=>{O(g,.13,0xffd166,0,-.4,0);[.35,.62,.9].forEach(r=>T(g,r,.05,0xffd166,1.57,0,-.4,0).rotation.z=.785)}
+    };
+    const build=(map,list)=>list.map(k=>{const g=new THREE.Group();map[k](g);g.visible=false;S.add(g);return g});
+    const fly=build(parts,[...Object.keys(parts),"led","chip","gear","res"]),sym=build(symbols,Object.keys(symbols));
+
+    const N=innerWidth<600?350:800,pos=new Float32Array(N*3).map(()=>(Math.random()-.5)*18),pg=new THREE.BufferGeometry();
+    pg.setAttribute("position",new THREE.BufferAttribute(pos,3));
+    const dust=new THREE.Points(pg,new THREE.PointsMaterial({color:0x7fd8ff,size:.04,transparent:true,opacity:.7}));S.add(dust);
+
+    // Edit this list to change the intro photos
+    const shots=["https://i.postimg.cc/d3wygDNC/1798183057236.png","https://i.postimg.cc/W3MZ908s/1798183149879.png","https://i.postimg.cc/rm6WCfSZ/1798183195108.png","https://i.postimg.cc/76v7MKgM/1798183656102.png"].map(src=>{const i=new Image();i.className="shot";i.alt="";i.src=src;box.appendChild(i);return i});
+
+    const ease=x=>{x=Math.min(1,Math.max(0,x));return x*x*(3-2*x)};
+    let t=0,last=performance.now(),started=false,limit;
+    const go=document.getElementById("go"),iname=document.getElementById("iname");
+    box.addEventListener("click",e=>{document.getElementById("bgm").play().catch(()=>{});if(started||e.target.id==="skip")return;started=true;go.remove();limit=setTimeout(endIntro,45000)});
+    (function loop(now){
+      if(box.hidden){R.dispose();R.domElement.remove();return}
+      const dt=Math.min(Math.max(0,((now||last)-last)/1000),.05);last=now||last;t=started?t+dt*.6:Math.min(2.4,t+dt);
+      if(started&&t<2.4)t=2.4;
+      iname.classList.toggle("on",t>=14.7);
+      const out=ease((t-16.6)/1.6);
+      const dim=ease((t-9.3)/.6)-ease((t-14.4)/.6);
+      logo.scale.setScalar(ease(t/2)*(1-.5*dim));logo.position.set(0,2.4*dim,-2*dim);logo.rotation.y=(1-ease(t/2.5))*-3.1+Math.sin(t*.7)*.3;
+      fly.forEach((g,i)=>{const q=(t-2.4-i*.22)/3;g.visible=q>0&&q<1;const side=i%2?1:-1;g.position.set(side*(1.3+(i*.37)%2)+side*q,-6+q*12,[-4,1,3,-1.5][i%4]);g.rotation.set(t*.7+i,t*.9+i,i);g.scale.setScalar(.8*(1-ease((q-.7)/.3)))});
+      sym.forEach((g,i)=>{const q=ease((t-6.2)/.8)*(1-ease((t-9.1)/.6)),a=i/sym.length*6.283+t*.7;g.visible=q>0;g.position.set(Math.cos(a)*3.1,Math.sin(a)*2.6,Math.sin(a)*.8);g.rotation.y=Math.sin(t*2+i)*.5;g.scale.setScalar(.65*q)});
+      shots.forEach((im,i)=>{const a=9.6+i*1.3;im.classList.toggle("on",t>=a&&t<a+1.3);im.classList.toggle("gone",t>=a+1.3)});
+      dust.rotation.y=t*.03;dust.scale.setScalar(1+out*1.5);
+      C.position.set(Math.sin(t*.25)*.4,0,9+out*9);C.lookAt(0,0,0);
+      if(t>17.4){clearTimeout(limit);endIntro()}
+      R.render(S,C);requestAnimationFrame(loop);
+    })();
+  })();
+  </script>
+  <script>
+  (()=>{
+    // [photo, category, title]
+    const P=[
+      ["https://i.postimg.cc/d3wygDNC/1798183057236.png","academic","Math Wizard: Certificate of Appreciation"],
+      ["https://i.postimg.cc/0jPwhrX6/1798183064919.png","innovation","The Most Innovative Ideas"],
+      ["https://i.postimg.cc/qq43WgDz/1798183071588.png","innovation","Exceptional Creativity & Original Thinking"],
+      ["https://i.postimg.cc/W3MZ908s/1798183149879.png","science","Science Exhibition: Runner-up"],
+      ["https://i.postimg.cc/cHQ3Dfh0/1798183158317.png","art","Rangoli Making Competition: Second Prize"],
+      ["https://i.postimg.cc/qR8Km2LW/1798183190113.png","academic","Quiz Competition: First Prize"],
+      ["https://i.postimg.cc/rm6WCfSZ/1798183195108.png","art","Junior Boys Rangoli Making: Winner"],
+      ["https://i.postimg.cc/k4xSjWck/1798183201585.png","science","Science Exhibition: Winner"],
+      ["https://i.postimg.cc/fL4Xj8x2/1798183206504.png","sports","Sack Race: Third Prize"],
+      ["https://i.postimg.cc/nz87Y3v4/1798183210298.png","sports","Balloon Burst Race: Third Prize"],
+      ["https://i.postimg.cc/76v7MKgM/1798183656102.png","innovation","Youth Innovation Fair 2025: Certificate, Medal & Trophy"],
+      ["https://i.postimg.cc/LsgL1cZg/1798183661519.png","taekwondo","Taekwondo Belt Promotion Certificate"],
+      ["https://i.postimg.cc/6Q4nvkGG/1798183721988.png","collection","Medal Collection"],
+      ["https://i.postimg.cc/yN3cZMSd/1798183725565.png","collection","RPM Academy Medal Display"],
+      ["https://i.postimg.cc/mr1CHvFc/1798184117063.png","collection","Complete Achievement Display"]
+    ];
+    const tabs=document.getElementById("tabs"),grid=document.getElementById("photos"),box=document.getElementById("lightbox");
+    const show=c=>{
+      grid.innerHTML=P.filter(x=>c==="all"||x[1]===c).map(([u,,t])=>`<figure><img src="${u}" alt="${t}" loading="lazy" tabindex="0"><figcaption>${t}</figcaption></figure>`).join("");
+      [...tabs.children].forEach(b=>b.classList.toggle("on",b.dataset.c===c));
+    };
+    tabs.innerHTML=[["all","All"],["academic","Academic"],["science","Science"],["innovation","Innovation"],["art","Art"],["sports","Sports"],["taekwondo","Taekwondo"],["collection","Medals & Trophies"]].map(([c,t])=>`<button data-c="${c}">${t}</button>`).join("");
+    tabs.onclick=e=>{if(e.target.dataset.c)show(e.target.dataset.c)};
+    const open=e=>{if(e.target.tagName==="IMG"){box.firstElementChild.src=e.target.src;box.firstElementChild.alt=e.target.alt;box.showModal()}};
+    grid.onclick=open;grid.onkeydown=e=>{if(e.key==="Enter")open(e)};
+    show("all");
+  })();
+  </script>
+  <audio id="bgm" loop preload="auto"><source src="https://cdn.jsdelivr.net/gh/shravankumargupta15071987-hue/My-audio@7c9309fbd78bf7c75e440f19b7822a56f75f2d15/Monody%20(Radio%20Edit)%20-%20TheFatRat%2C%20Laura%20Brehm.mp3" type="audio/mpeg"><source src="https://raw.githubusercontent.com/shravankumargupta15071987-hue/My-audio/7c9309fbd78bf7c75e440f19b7822a56f75f2d15/Monody%20(Radio%20Edit)%20-%20TheFatRat%2C%20Laura%20Brehm.mp3" type="audio/mpeg"></audio>
+  <button id="music" title="Music: Monody by TheFatRat ft. Laura Brehm">♪ Tap for music</button>
+  <script>
+  (()=>{
+    const a=document.getElementById("bgm"),b=document.getElementById("music"),v=document.querySelector("video.video");
+    let off=false;
+    const label=()=>b.textContent=a.paused?"♪ Tap for music":"♪ Monody · TheFatRat (mute)";
+    const start=()=>{if(!off&&a.paused)a.play().catch(()=>{})};
+    a.onplay=a.onpause=label;
+    ["pointerdown","touchend","keydown","click"].forEach(e=>addEventListener(e,x=>{if(x.target!==b)start()},{passive:true}));
+    const fail=m=>b.textContent="⚠ "+m;
+    b.onclick=()=>{
+      if(!a.paused){off=true;a.pause();return}
+      off=false;b.textContent="♪ Loading…";
+      if(a.error||a.networkState===3)a.load();
+      a.play().catch(e=>fail("Music not playing ("+e.name+")"));
+    };
+    a.querySelector("source:last-of-type").addEventListener("error",()=>fail("Audio file did not load"));
+    // music keeps playing, only softer, while the video has sound
+    const duck=()=>a.volume=(!v.paused&&!v.muted&&v.volume>0)?.15:1;
+    ["play","pause","volumechange"].forEach(e=>v.addEventListener(e,duck));
+    start();
+  })();
+  </script>
+</body>
+</html>
